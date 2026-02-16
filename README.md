@@ -4,7 +4,7 @@ Dieses Projekt entstand im Rahmen einer Bachelorarbeit. Es untersucht, wie die z
 
 ## Projektübersicht
 
-Der Kern dieses Repositories ist ein Simulationsmodell, das gemessene Wirkleistungsprofile von Haushalten und Wärmepumpen analysiert, skaliert und optimiert. Es wird untersucht, wie viel Leistung durch zeitliche Verschiebung des WP-Betriebs an kritischen Wintertagen eingespart werden kann.
+Der Kern dieses Skripts ist ein Simulationsmodell, das gemessene Lastprofile von Haushalten und Wärmepumpen analysiert, skaliert und optimiert. Es wird untersucht, wie viel Leistung durch zeitliche Verschiebung des WP-Betriebs an kritischen Wintertagen eingespart werden kann.
 
 ## Zentrale Funktionen
 * **Datenaufbereitung:** Bereinigung und Reindizierung von 15-Minuten-Lastgängen (Pandas).
@@ -13,6 +13,6 @@ Der Kern dieses Repositories ist ein Simulationsmodell, das gemessene Wirkleistu
 * **Skalierbarkeit:** Hochrechnung der Profile auf Clustergrößen von n=46 bis n=10.000 Haushalte unter Berücksichtigung von Gleichzeitigkeitsfaktoren.
 
 ##  Verwendete Technologien
-* **Sprache:** Python 3.x
+* **Sprache:** Python 
 * **Bibliotheken:** `pandas`, `numpy`, `matplotlib` (Visualisierung), `matplotlib.dates`
 
