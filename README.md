@@ -1,4 +1,4 @@
-# Analyse der Lastverschiebungspotenziale von Wärmepumpen (WP) im Niederspannungsnetz
+# Analyse der Lastverschiebungspotenziale von Wärmepumpen im Niederspannungsnetz
 
 Dieses Projekt entstand im Rahmen einer Bachelorarbeit. Es untersucht, wie die zusätzliche Netzlast durch Wärmepumpen mithilfe von Lastmanagement geglättet werden kann, um eine Überlastung der Ortsnetztransformatoren zu vermeiden.
 
