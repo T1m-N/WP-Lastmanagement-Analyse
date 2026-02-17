@@ -12,6 +12,11 @@ Der Kern dieses Skripts ist ein Simulationsmodell, das gemessene Lastprofile von
 * **Energieerhaltende Lastverschiebung:** Implementierung eines Pufferspeichermodells (Rebound-Effekt), das sicherstellt, dass die benötigte thermische Energie zeitversetzt nachgeholt wird.
 * **Skalierbarkeit:** Hochrechnung der Profile auf Clustergrößen von n=46 bis n=10.000 Haushalte unter Berücksichtigung von Gleichzeitigkeitsfaktoren.
 
+## Datenbasis
+* **Quelle:** [tbrumue/heapo](https://github.com/tbrumue/heapo)
+* **Inhalt:** Hochaufgelöste Monitoring-Daten von Wärmepumpenanlagen und Haushaltsstromverbräuchen.
+
+
 ##  Verwendete Technologien
 * **Sprache:** Python 
 * **Bibliotheken:** `pandas`, `numpy`, `matplotlib` (Visualisierung), `matplotlib.dates`
